@@ -46,7 +46,21 @@ An email appearing to come from the recipient's sister, with the subject "(3 pic
 | Indicator | Result |
 |---|---|
 | rjhoarsd[.]com (VirusTotal) | 0/92, tagged **dga**, created 11 hours before lookup, registrar Namecheap |
+| ginrt[.]rjhoarsd[.]com (URLScan.io) | **Never seen:** no record of this hostname before this investigation |
 | Sending IP | Microsoft outbound mail infrastructure, so IP reputation does not apply |
+
+## Evidence
+**Gmail authentication summary: SPF and DKIM pass, DMARC fails (personal details and the student ID redacted)**
+![Gmail Show original summary](../screenshots/phish-002-gmail-auth-summary.png)
+
+**CyberChef: Base64 body decoded and the link extracted (From Base64, Extract URLs, Defang URL)**
+![CyberChef decoding the email body](../screenshots/phish-002-cyberchef-decoded.png)
+
+**VirusTotal: rjhoarsd[.]com created hours earlier, 0 of 92 detections, tagged dga**
+![VirusTotal result for the link domain](../screenshots/phish-002-vt-rjhoarsd.png)
+
+**URLScan.io: hostname never seen before**
+![URLScan showing the hostname was never seen](../screenshots/phish-002-urlscan-never-seen.png)
 
 ## Red flags
 1. **Display name does not match the address:** a family member's name on a numbered university student account in Thailand.
